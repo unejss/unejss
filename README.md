@@ -55,41 +55,42 @@
 <table>
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="50" height="50" />
+    <!--https://techstack-generator.vercel.app -->
+        <img src="./assets/techstack/csharp-icon.svg" alt="icon" width="50" height="50" />
       <br>C#
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
+        <img src="./assets/techstack/python-icon.svg" alt="icon" width="50" height="50" />
       </a>
       <br>Python
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="50" height="50" />
+        <img src="./assets/techstack/js-icon.svg" alt="icon" width="50" height="50" />
       <br>Javascript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="50" height="50" />
+        <img src="./assets/techstack/cpp-icon.svg" alt="icon" width="50" height="50" />
       <br>C++
     </td>
        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="50" height="50" />
+        <img src="./assets/techstack/django-icon.svg" alt="icon" width="50" height="50" />
       <br>Django
     </td>
        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="50" height="50" alt="GitHub" />
+        <img src="./assets/techstack/github-icon.svg" width="50" height="50" alt="GitHub" />
       <br>Github
     </td>
           <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50" height="50" alt="Rest API" />
+        <img src="./assets/techstack/restapi-icon.svg" width="50" height="50" alt="Rest API" />
       <br>Rest API
     </td>
           <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50" alt="Rest API" />
+        <img src="./assets/techstack/react-icon.svg" width="50" height="50" alt="Rest API" />
       <br>React
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="50" height="50" />
+        <img src="./assets/techstack/nginx-icon.svg" alt="icon" width="50" height="50" />
       <br>Nginx
     </td>
   </tr>
@@ -181,3 +182,4 @@
 <!-- Footer -->
 
 <img src="./assets/images/Footer.jpg">
+
